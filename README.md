@@ -36,6 +36,7 @@ HALAMAN CHECKOUT    : <a href="https://eventamikom3378.free.laravel.cloud/checko
 HALAMAN CO MIDTRANS : <a href="https://eventamikom3378.free.laravel.cloud/success/TRX-1782462311-Uf9Zn">https://eventamikom3378.free.laravel.cloud/success/TRX-1782462311-Uf9Zn</a>
 HALAMAN LAPORAN TRX : <a href="https://eventamikom3378.free.laravel.cloud/admin/transactions">https://eventamikom3378.free.laravel.cloud/admin/transactions</a>
 
+TUGAS 12
 HALAMAN LAPORAN TRX : <a href="https://eventamikom3378.free.laravel.cloud/admin/transactions">https://eventamikom3378.free.laravel.cloud/admin/transactions</a>
 
 </pre>
