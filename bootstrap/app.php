@@ -10,18 +10,15 @@ return Application::configure(basePath: dirname(__DIR__))
         commands: __DIR__.'/../routes/console.php',
         health: '/up',
     )
-    ->withMiddleware(function (Middleware $middleware): void {
+    ->withMiddleware(function (Middleware $middleware) {
         $middleware->alias([
             // Sesuaikan dengan nama class middleware admin Anda
             'admin' => \App\Http\Middleware\AdminMiddleware::class, 
         ]);
         $middleware->validateCsrfTokens(except: [
-         '/midtrans/callback', // Mengecualikan route webhook Midtrans dari blokir CSRF
+            '/midtrans/callback', // Mengecualikan route webhook Midtrans dari blokir CSRF
         ]);
     })
-
-     ->withMiddleware(function (Middleware $middleware) {
-     $middleware->validateCsrfTokens(except: [
-         '/midtrans/callback', // Mengecualikan route webhook Midtrans dari blokir CSRF
-     ]);
-    })
+    ->withExceptions(function (Exceptions $exceptions) {
+        //
+    })->create();
