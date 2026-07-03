@@ -35,8 +35,12 @@ TUGAS 11
 HALAMAN CHECKOUT    : <a href="https://eventamikom3378.free.laravel.cloud/checkout/4">https://eventamikom3378.free.laravel.cloud/checkout/4</a>
 HALAMAN CO MIDTRANS : <a href="https://eventamikom3378.free.laravel.cloud/success/TRX-1782462311-Uf9Zn">https://eventamikom3378.free.laravel.cloud/success/TRX-1782462311-Uf9Zn</a>
 HALAMAN LAPORAN TRX : <a href="https://eventamikom3378.free.laravel.cloud/admin/transactions">https://eventamikom3378.free.laravel.cloud/admin/transactions</a>
-    
+
+HALAMAN LAPORAN TRX : <a href="https://eventamikom3378.free.laravel.cloud/admin/transactions">https://eventamikom3378.free.laravel.cloud/admin/transactions</a>
+
 </pre>
+https://eventamikom3378.free.laravel.cloud/admin/transactions
+HALAMAN LAPORAN TRX : <a href="https://eventamikom3378.free.laravel.cloud/admin/transactions">https://eventamikom3378.free.laravel.cloud/admin/transactions</a>
     
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
